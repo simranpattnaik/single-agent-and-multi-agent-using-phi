@@ -144,9 +144,3 @@ python multiagent_analysis.py
 * Implement caching to reduce API calls
 * Optimize multi-agent coordination
 
----
-
-## Author
-
-Prashanth
-BCA Student focused on building practical AI systems and exploring agent-based architectures.
